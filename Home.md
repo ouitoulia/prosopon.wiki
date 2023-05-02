@@ -1,3 +1,1 @@
-Welcome to the prosopon wiki!
-
-#first mizi!
+Idee, linee guida, scenari ed altro...
